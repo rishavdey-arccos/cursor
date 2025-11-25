@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+:root {
+  --arccos-ink: #030a06;
+  --arccos-graphite: #07140d;
+  --arccos-forest: #13231a;
+  --arccos-ash: #1f2a23;
+  --arccos-green: #56c271;
+  --arccos-green-bright: #7fe099;
+  --arccos-cloud: #f5faf6;
+  --arccos-slate: #8ca08f;
+}
+
+@theme inline {
+  --color-background: var(--arccos-ink);
+  --color-foreground: var(--arccos-cloud);
+  --font-sans: var(--font-montserrat);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-montserrat), "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: var(--arccos-ink);
+  color: var(--arccos-cloud);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--arccos-green);
+  color: #031106;
+}
+
+.section-shell {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.glass-panel {
+  background: rgba(9, 20, 13, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(28px);
+}
+
+.gradient-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 999px;
+  background: radial-gradient(circle at 30% 20%, rgba(126, 224, 153, 0.35), transparent 60%);
+  filter: blur(60px);
+  pointer-events: none;
+}
+
+.text-gradient {
+  background: linear-gradient(120deg, #ffffff 0%, #c8f1dc 60%, #7fe099 100%);
+  -webkit-background-clip: text;
+  color: transparent;
+}
